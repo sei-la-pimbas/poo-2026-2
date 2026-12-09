@@ -1,0 +1,33 @@
+public class Funcionario {
+
+    private String nome;
+    private int matricula;
+    private String telefone;
+    private String cpf;
+
+    public Funcionario(String nome, int matricula, String telefone, String cpf) {
+        this.nome = nome;
+        this.matricula = matricula;
+        this.telefone = telefone;
+        this.cpf = cpf;
+    }
+
+    public void exibir_dados() {
+        System.out.println("Nome: " + nome);
+        System.out.println("Matrícula: " + matricula);
+        System.out.println("Telefone: " + telefone);
+        System.out.println("CPF: " + cpf);
+    }
+
+    public String getTelefone() {
+        return telefone;
+    }
+
+    public String getNome() {
+        return nome;
+    }
+
+    public String getCpf() {
+        return cpf;
+    }
+}
