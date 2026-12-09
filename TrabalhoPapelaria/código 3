@@ -1,0 +1,29 @@
+public class Produto {
+
+    private int id_produto;
+    private String nome_produto;
+    private int preco;
+    private Pedido pedido;
+
+    public Produto(int id_produto, String nome_produto,
+                   int preco, Pedido pedido) {
+        this.id_produto = id_produto;
+        this.nome_produto = nome_produto;
+        this.preco = preco;
+        this.pedido = pedido;
+    }
+
+    public void exibir_dados() {
+        System.out.println("ID Produto: " + id_produto);
+        System.out.println("Nome Produto: " + nome_produto);
+        System.out.println("Preço: " + preco);
+
+        if (pedido != null) {
+            pedido.exibir_dados();
+        }
+    }
+
+    public String getNomeProduto() {
+        return nome_produto;
+    }
+}
