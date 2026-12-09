@@ -1,0 +1,22 @@
+public class Pedido {
+
+    private int quantidade;
+    private String tipo;
+    private int preco;
+
+    public Pedido(int quantidade, String tipo, int preco) {
+        this.quantidade = quantidade;
+        this.tipo = tipo;
+        this.preco = preco;
+    }
+
+    public void exibir_dados() {
+        System.out.println("Quantidade: " + quantidade);
+        System.out.println("Tipo: " + tipo);
+        System.out.println("Preço: " + preco);
+    }
+
+    public String getTipo() {
+        return tipo;
+    }
+}
