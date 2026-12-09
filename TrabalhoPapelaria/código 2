@@ -1,0 +1,40 @@
+public class Clientes {
+
+    private String nome;
+    private int id_cliente;
+    private String telefone;
+    private String cpf;
+    private Pedido pedido;
+
+    public Clientes(String nome, int id_cliente, String telefone,
+                    String cpf, Pedido pedido) {
+        this.nome = nome;
+        this.id_cliente = id_cliente;
+        this.telefone = telefone;
+        this.cpf = cpf;
+        this.pedido = pedido;
+    }
+
+    public void exibir_dados() {
+        System.out.println("Nome: " + nome);
+        System.out.println("ID Cliente: " + id_cliente);
+        System.out.println("Telefone: " + telefone);
+        System.out.println("CPF: " + cpf);
+
+        if (pedido != null) {
+            pedido.exibir_dados();
+        }
+    }
+
+    public String getNome() {
+        return nome;
+    }
+
+    public String getTelefone() {
+        return telefone;
+    }
+
+    public String getCpf() {
+        return cpf;
+    }
+}
