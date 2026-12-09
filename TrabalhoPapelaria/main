@@ -1,0 +1,46 @@
+public class Main {
+
+    public static void main(String[] args) {
+
+        // Criando um pedido
+        Pedido pedido1 = new Pedido(2, "Compra", 100);
+
+        // Criando um funcionário
+        Funcionario funcionario1 = new Funcionario(
+            "Carlos",
+            101,
+            "47999999999",
+            "12345678900"
+        );
+
+        // Criando um cliente
+        Clientes cliente1 = new Clientes(
+            "João",
+            1,
+            "47988888888",
+            "98765432100",
+            pedido1
+        );
+
+        // Criando um produto
+        Produto produto1 = new Produto(
+            10,
+            "Notebook",
+            3500,
+            pedido1
+        );
+
+        // Exibindo os dados
+        System.out.println("=== FUNCIONÁRIO ===");
+        funcionario1.exibir_dados();
+
+        System.out.println("\n=== CLIENTE ===");
+        cliente1.exibir_dados();
+
+        System.out.println("\n=== PRODUTO ===");
+        produto1.exibir_dados();
+
+        System.out.println("\n=== PEDIDO ===");
+        pedido1.exibir_dados();
+    }
+}
